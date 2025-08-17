@@ -1,0 +1,107 @@
+.admin-view {
+  padding: 20px;
+  background: #f4f6f8; /* same light background */
+  min-height: 100vh;
+}
+
+/* 🔹 Position logout button top-right */
+.admin-view .logout-btn {
+  display: inline-block;
+  margin-bottom: 20px;
+  float: right; /* move it to the top-right */
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #43a047; /* green to match previous theme */
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.admin-view .logout-btn:hover {
+  background-color: #357a38; /* darker green hover */
+}
+
+.admin-view .report-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: flex-start; /* not centered */
+}
+
+.admin-view .report-item {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  padding: 20px;
+  width: 300px;
+  text-align: left;
+  transition: transform 0.2s ease;
+}
+
+.admin-view .report-item:hover {
+  transform: translateY(-2px);
+}
+
+.admin-view .report-item h3 {
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+  color: #222;
+  font-weight: 600;
+}
+
+.admin-view .report-item p {
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 12px;
+}
+
+.admin-view .status-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.admin-view .status-buttons button {
+  flex: 1;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+/* Match previous theme colors */
+.admin-view .status-buttons .approve-btn {
+  background-color: #1e95e5;
+}
+.admin-view .status-buttons .approve-btn:hover {
+  background-color: #187dc0;
+}
+
+.admin-view .status-buttons .reject-btn {
+  background-color: #43a047;
+}
+.admin-view .status-buttons .reject-btn:hover {
+  background-color: #357a38;
+}
+
+.admin-view .status-buttons .pending-btn {
+  background-color: #eb8b1e;
+}
+.admin-view .status-buttons .pending-btn:hover {
+  background-color: #cf7310;
+}
+
+.admin-view .report-image {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-top: 12px;
+  object-fit: cover;
+}

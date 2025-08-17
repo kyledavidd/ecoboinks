@@ -1,0 +1,14 @@
+.App {
+  font-family: sans-serif;
+  text-align: center;
+}
+
+.user-view, .admin-view, .home-page {
+  padding: 20px;
+}
+
+@media (max-width: 768px) {
+  .App {
+    display: block;
+  }
+}
