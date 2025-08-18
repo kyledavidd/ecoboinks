@@ -1,0 +1,174 @@
+/*
+ * ReadMore.css - World-Class Infographic Styling
+ *
+ * This CSS file creates a clean, modern, and animated layout
+ * for the ReadMore component, focusing on readability and visual appeal.
+ */
+
+/* General Page Layout & Colors */
+.readmore-container {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f4f8; /* Light blue-gray background */
+  color: #333;
+  min-height: 100vh;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Header & Back Button */
+.readmore-header {
+  width: 100%;
+  max-width: 900px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  margin-bottom: 24px;
+}
+
+.back-button {
+  position: absolute;
+  left: 0;
+  font-size: 24px;
+  color: #555;
+  text-decoration: none;
+  transition: transform 0.2s ease-in-out;
+}
+
+.back-button:hover {
+  transform: translateX(-5px);
+}
+
+.readmore-title {
+  font-size: 2.5rem;
+  color: #2e7d32;
+  font-weight: bold;
+  text-align: center;
+  flex-grow: 1;
+  margin: 0;
+}
+
+/* Main Content Area */
+.readmore-content {
+  width: 100%;
+  max-width: 900px;
+}
+
+.intro-text {
+  font-size: 1.1rem;
+  text-align: center;
+  line-height: 1.6;
+  color: #666;
+  margin-bottom: 40px;
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* Infographic Grid Layout */
+.infographic-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+/* Infographic Card Styling & Animation */
+.infographic-card-readmore {
+  background-color: #ffffff;
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+  border-top: 5px solid var(--card-color);
+  animation: fadeInUp 0.8s ease-in-out;
+}
+
+.infographic-card-readmore:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.icon-wrapper {
+  background-color: var(--card-color);
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  transform: scale(0.95);
+  transition: transform 0.3s ease-in-out;
+}
+
+.infographic-card-readmore:hover .icon-wrapper {
+  transform: scale(1.05);
+}
+
+.infographic-icon {
+  font-size: 36px;
+}
+
+.infographic-heading {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #2e7d32;
+  margin: 0 0 10px;
+}
+
+.infographic-description {
+  font-size: 1rem;
+  color: #666;
+  line-height: 1.5;
+}
+
+/* Call-to-Action Section */
+.call-to-action {
+  text-align: center;
+  margin-top: 50px;
+  padding: 30px;
+  background-color: #e3f2fd;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.call-to-action p {
+  font-size: 1.2rem;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.report-now-button {
+  background-color: #43a047;
+  color: #fff;
+  padding: 15px 30px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border-radius: 50px;
+  text-decoration: none;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s ease-in-out, background-color 0.2s ease-in-out;
+}
+
+.report-now-button:hover {
+  background-color: #2e7d32;
+  transform: translateY(-2px);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

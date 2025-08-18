@@ -1,13 +1,14 @@
 .user-view {
   display: flex;
-  flex-direction: column;      /* stack items top → bottom */
-  align-items: center;         /* center horizontally */
-  justify-content: flex-start; /* align everything from the top */
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
   min-height: 100vh;
   padding: 20px;
   background: linear-gradient(135deg, #e0f7fa, #f1f8e9);
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   box-sizing: border-box;
+  position: relative;
 }
 
 .user-view h1 {
@@ -69,7 +70,7 @@
   font-weight: bold;
   cursor: pointer;
   transition: all 0.3s ease;
-  width: 100%;
+  width: 100%; /* default full width for form buttons */
 }
 
 .user-view button[type="button"] {
@@ -88,6 +89,30 @@
 
 .user-view button[type="submit"]:hover {
   background: #2e7d32;
+}
+
+/* Back button - floating top-left */
+.back-button {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  background: #f44336;
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  width: auto !important;   /* override the full-width rule */
+  min-width: unset;         /* reset any defaults */
+  display: inline-block;    /* make it shrink to fit text */
+  z-index: 1000;
+  transition: background 0.3s ease;
+}
+
+.back-button:hover {
+  background: #c62828;
 }
 
 .camera-container {
@@ -142,5 +167,12 @@
   .user-view button {
     font-size: 0.9rem;
     padding: 10px;
+  }
+
+  .back-button {
+    font-size: 0.8rem;
+    padding: 5px 10px;
+    top: 15px;
+    left: 15px;
   }
 }

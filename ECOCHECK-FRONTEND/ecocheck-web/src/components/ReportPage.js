@@ -1,4 +1,5 @@
 import React, { useState, useRef, useEffect } from 'react';
+import { useNavigate } from 'react-router-dom';
 import axios from 'axios';
 import './ReportPage.css';
 
@@ -19,6 +20,7 @@ const ReportPage = () => {
   const [locationStatus, setLocationStatus] = useState('Fetching...');
   const videoRef = useRef(null);
   const photoCanvasRef = useRef(null);
+  const navigate = useNavigate(); // ✅ for back navigation
 
   const getHumanReadableAddress = async (lat, lon) => {
     try {
@@ -106,6 +108,9 @@ const ReportPage = () => {
 
   return (
     <div className="user-view">
+      {/* ✅ Back Button */}
+      <button className="back-button" onClick={() => navigate('/')}>←</button>
+
       <h1>Submit a New Report</h1>
       <form onSubmit={handleSubmit}>
         <p><strong>Location Status:</strong> {locationStatus}</p>
